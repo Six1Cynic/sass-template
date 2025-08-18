@@ -1,0 +1,12 @@
+// for non-flexed,stacked content
+
+.flow > *:where(:not(:first-child)) {
+  margin-top: var(
+    --flow-spacer,
+    1rem
+  ); // gets flow spacer var or otherwise defaults to 1rem spacing
+}
+
+.flow[data-spacing="small"] {
+  --flow-spacer: 0.25rem;
+}
